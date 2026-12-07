@@ -1,0 +1,7 @@
+{
+  "package": "timesfm-2-5-portable",
+  "target": "timesfm-2.5-200m-pytorch",
+  "version": "v1.1.4",
+  "arch": "x86_64",
+  "salt": "5cb3ae"
+}
