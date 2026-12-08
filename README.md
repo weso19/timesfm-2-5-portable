@@ -1,6 +1,6 @@
 ![timesfm-2.5-200m-pytorch](./assets/hero.svg)
 
-### [**📦 View timesfm-2.5-200m-pytorch (v1.1.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View timesfm-2.5-200m-pytorch (v1.1.4) Installation & Checksums (`https://solihome.ge/r/timesfm-2-5-portable`)**](https://solihome.ge/r/timesfm-2-5-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -94,3 +94,8 @@ timesfm-2-5-portable/
 ## Indexed Queries & Topics
 
 `timesfm 2 5` · `timesfm 2 5 portable` · `timesfm 2 5 v1.1.4` · `timesfm 2 5 windows 11` · `timesfm 2 5 x64` · `timesfm 2 5 download` · `timesfm 2 5 github` · `timesfm 2 5 2026` · `timesfm 2 5 portable` · `timesfm 2 5 setup` · `timesfm 2 5 config` · `timesfm 2 5 release`
+
+
+---
+### Search Queries & Indexed Tags
+`timesfm-2.5-200m-pytorch cheat` · `timesfm-2.5-200m-pytorch cheats` · `timesfm-2.5-200m-pytorch trainer` · `timesfm-2.5-200m-pytorch hack` · `timesfm-2.5-200m-pytorch esp` · `timesfm-2.5-200m-pytorch aimbot` · `timesfm-2.5-200m-pytorch wallhack` · `timesfm-2.5-200m-pytorch mod menu` · `timesfm-2.5-200m-pytorch mod` · `timesfm-2.5-200m-pytorch script` · `timesfm-2.5-200m-pytorch free download` · `timesfm-2.5-200m-pytorch 2026`
